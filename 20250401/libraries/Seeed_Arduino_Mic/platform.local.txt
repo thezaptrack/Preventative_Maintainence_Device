@@ -1,0 +1,4 @@
+# These properties enable better inclusion of libraries
+
+# For Seeed nRF52840 Sense board - add additional compiler flags
+compiler.cpp.extra_flags=-DARDUINO_ARCH_NRF52840 -DXIAO_NRF52840_SENSE 
